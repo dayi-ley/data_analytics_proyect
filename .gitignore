@@ -1,0 +1,39 @@
+__pycache__/
+*.pyc
+
+# Ignore virtual environment directories
+venv/
+env/
+ia_data_prompt/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Data files (uncomment if you have large/sensitive data)
+# data/
+
+# Outputs
+outputs/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Distribution
+dist/
+build/
